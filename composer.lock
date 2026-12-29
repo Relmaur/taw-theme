@@ -1108,16 +1108,16 @@
         },
         {
             "name": "taw/core",
-            "version": "v1.107.0",
+            "version": "v1.108.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Relmaur/taw-core.git",
-                "reference": "9da66c8d09ba886d0d1b2767ba98fa1cf7dc26e8"
+                "reference": "75a017140a19349c5dfb64ec345d50bef545a40b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Relmaur/taw-core/zipball/9da66c8d09ba886d0d1b2767ba98fa1cf7dc26e8",
-                "reference": "9da66c8d09ba886d0d1b2767ba98fa1cf7dc26e8",
+                "url": "https://api.github.com/repos/Relmaur/taw-core/zipball/75a017140a19349c5dfb64ec345d50bef545a40b",
+                "reference": "75a017140a19349c5dfb64ec345d50bef545a40b",
                 "shasum": ""
             },
             "require": {
@@ -1190,10 +1190,10 @@
             ],
             "description": "TAW — data layer framework for WordPress (fields, options, REST-exposed meta, content interchange), plus an optional classic-theme toolkit (block system, Vite asset pipeline)",
             "support": {
-                "source": "https://github.com/Relmaur/taw-core/tree/v1.107.0",
+                "source": "https://github.com/Relmaur/taw-core/tree/v1.108.0",
                 "issues": "https://github.com/Relmaur/taw-core/issues"
             },
-            "time": "2026-11-30T21:57:59+00:00"
+            "time": "2026-12-29T01:26:15+00:00"
         }
     ],
     "packages-dev": [
