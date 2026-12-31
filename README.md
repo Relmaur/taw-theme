@@ -630,7 +630,7 @@ taw-theme/
 
 | Dependency | Version |
 | ---------- | ------- |
-| WordPress  | 6.0+    |
+| WordPress  | 7.0+    |
 | PHP        | 8.2+    |
 | Composer   | 2.0+    |
 | Node.js    | 20.19+  |
